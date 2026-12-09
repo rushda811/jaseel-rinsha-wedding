@@ -507,14 +507,37 @@ Fathima Rinsha    </h3>
               </section>
             </Reveal>
 
-            <Reveal className="relative mt-24 text-center">
-              <img src={f4} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(90%,660px)]" />
-              <div className="relative -mt-8 pb-24 sm:-mt-12">
-                <p className="font-script text-5xl text-ivory sm:text-6xl">Jaseel &amp; Rinsha</p>
-                <p className="mt-4 text-[10px] uppercase tracking-[0.45em] text-ivory/60">Forever begins here</p>
-                <div className="mx-auto mt-7 h-px w-24 bg-gold/60" />
-              </div>
-            </Reveal>
+       
+<Reveal className="relative mt-24 text-center">
+  <div className="relative z-10 -mb-2 pb-8">
+    <div className="mx-auto h-px w-48 bg-gold/60 sm:w-72" />
+
+    <div className="mt-8 flex flex-col items-center px-5">
+      <span className="font-serif text-xs font-bold uppercase tracking-[0.28em] text-gold sm:text-sm">
+        Crafted by
+      </span>
+
+      <span
+        className="mt-3 font-script text-5xl leading-[1.15] text-gold sm:text-6xl"
+        style={{ animation: "gold-sheen 9s ease-in-out infinite" }}
+      >
+        Aurelle Vows
+      </span>
+
+      <span className="mt-3 font-serif text-xs font-semibold uppercase tracking-[0.2em] text-ivory/80 sm:text-sm">
+        Bespoke Wedding Invitations
+      </span>
+    </div>
+  </div>
+
+  <img
+    src={f4}
+    alt=""
+    loading="lazy"
+    className="floral-shadow mx-auto w-[min(90%,660px)]"
+  />
+</Reveal>
+
         </>
       )}
     </main>
