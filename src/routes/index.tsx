@@ -325,8 +325,8 @@ function Index() {
               {musicOn ? <Volume2 size={19} /> : <VolumeX size={19} />}
             </button>
           </div>
-            <Reveal>
-              <Frame
+<Reveal className="pt-16 sm:pt-24">
+     <Frame
                 deco={
                   <>
 <img src={f1} alt="" className="floral-shadow pointer-events-none absolute -left-10 -top-12 z-10 w-56 sm:-left-14 sm:-top-16 sm:w-72" />
