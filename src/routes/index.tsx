@@ -330,8 +330,9 @@ function Index() {
               <Frame
                 deco={
                   <>
-                    <img src={f1} alt="" className="floral-shadow pointer-events-none absolute -left-12 -top-16 z-10 w-44 sm:-left-16 sm:-top-20 sm:w-60" />
-                    <img src={f2} alt="" className="floral-shadow pointer-events-none absolute -bottom-16 -right-12 z-10 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
+<img src={f1} alt="" className="floral-shadow pointer-events-none absolute -left-8 -top-10 z-10 w-44 sm:-left-10 sm:-top-12 sm:w-60" />
+
+<img src={f2} alt="" className="floral-shadow pointer-events-none absolute -bottom-10 -right-8 z-10 w-44 sm:-bottom-12 sm:-right-10 sm:w-60" /> 
                   </>
                 }
               >
