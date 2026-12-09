@@ -216,7 +216,7 @@ const first = new Date(2027, 0, 1).getDay();
       </div>
       <div className="grid grid-cols-7 gap-1 text-sm">
         {["S", "M", "T", "W", "T", "F", "S"].map((day, index) => (
-          <div key={index} className="pb-2 text-xs font-semibold text-calendar-foreground/60">
+          <div key={index} className="pb-2 text-m font-semibold text-calendar-foreground/60">
             {day}
           </div>
         ))}
@@ -232,7 +232,7 @@ const first = new Date(2027, 0, 1).getDay();
           </div>
         ))}
       </div>
-      <p className="mt-4 text-xs uppercase tracking-[0.24em] text-calendar-foreground/70">Sunday · The tenth</p>
+      <p className="mt-4 text-m uppercase tracking-[0.24em] text-calendar-foreground/70">Sunday · The tenth</p>
     </div>
   );
 }
@@ -389,7 +389,7 @@ function Index() {
     <h3 className="mt-10 font-script text-5xl text-ivory sm:text-6xl">
 Mohamed Jaseel
     </h3>
-    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold">Son of</p>
+    <p className="mt-4 text-l uppercase tracking-[0.25em] text-gold">Son of</p>
     <p className="mt-2 text-base text-ivory/90">Jashimudheen MT  &amp; Sajeena Mol Pt</p>
     <p className="mt-2 text-sm leading-relaxed text-ivory/70">
       Manayam Thodi (H), Vengara,
@@ -402,7 +402,7 @@ Mohamed Jaseel
     {/* Groom */}
     <h3 className="font-script text-5xl text-ivory sm:text-6xl">
 Fathima Rinsha    </h3>
-    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold"> Daughter of</p>
+    <p className="mt-4 text-l uppercase tracking-[0.25em] text-gold"> Daughter of</p>
     <p className="mt-2 text-base text-ivory/90">
       Rasheed &amp; Zeenath
     </p>
@@ -415,12 +415,12 @@ Fathima Rinsha    </h3>
     <Line light />
 
     {/* Venue and date */}
-    <p className="mt-6 text-xs font-semibold tracking-[0.35em] text-gold sm:text-sm">
+    <p className="mt-6 text-m font-semibold tracking-[0.35em] text-gold sm:text-sm">
       WEDDING CEREMONY
     </p>
 
 <div className="relative mt-7 flex flex-col items-center text-center">
-  <p className="font-serif text-xs font-semibold uppercase tracking-[0.4em] text-gold">
+  <p className="font-serif text-m font-semibold uppercase tracking-[0.4em] text-gold">
     Sunday
   </p>
 
@@ -463,7 +463,7 @@ Fathima Rinsha    </h3>
   </p>
 
   <div className="mt-7 flex items-center justify-center gap-5">
-    <span className="text-xs font-semibold uppercase tracking-[0.3em] text-ivory/75">
+    <span className="text-m font-semibold uppercase tracking-[0.3em] text-ivory/75">
       Sunday
     </span>
 
@@ -471,7 +471,7 @@ Fathima Rinsha    </h3>
       10
     </span>
 
-    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-ivory/75">
+    <span className="text-m font-semibold uppercase tracking-[0.2em] text-ivory/75">
       January
     </span>
   </div>
@@ -502,7 +502,7 @@ Fathima Rinsha    </h3>
       <p className="font-serif text-3xl font-semibold tracking-[0.1em] text-gold sm:text-4xl">
         JAZEEEA
       </p>
-      <p className="mt-2 text-xs uppercase tracking-[0.25em] text-ivory/70">
+      <p className="mt-2 text-m uppercase tracking-[0.25em] text-ivory/70">
         Convention Centre
       </p>
     </div>
@@ -565,7 +565,7 @@ Fathima Rinsha    </h3>
     <div className="mx-auto h-px w-48 bg-gold/60 sm:w-72" />
 
     <div className="mt-8 flex flex-col items-center px-5">
-      <span className="font-serif text-xs font-bold uppercase tracking-[0.28em] text-gold sm:text-sm">
+      <span className="font-serif text-m font-bold uppercase tracking-[0.28em] text-gold sm:text-sm">
         Crafted by
       </span>
 
@@ -576,7 +576,7 @@ Fathima Rinsha    </h3>
         Aurelle Vows
       </span>
 
-      <span className="mt-3 font-serif text-xs font-semibold uppercase tracking-[0.2em] text-ivory/80 sm:text-sm">
+      <span className="mt-3 font-serif text-s font-semibold uppercase tracking-[0.2em] text-ivory/80 sm:text-sm">
         Bespoke Wedding Invitations
       </span>
     </div>
