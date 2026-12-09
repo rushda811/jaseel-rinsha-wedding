@@ -263,7 +263,6 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
 function Index() {
   const [stage, setStage] = useState<"cover" | "leaving" | "open">("cover");
   const [musicOn, setMusicOn] = useState(false);
-  const [autoScroll, setAutoScroll] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
 
@@ -323,7 +322,6 @@ function Index() {
     }
     window.setTimeout(() => {
       setStage("open");
-      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) setAutoScroll(true);
     }, 900);
   };
 
@@ -355,12 +353,6 @@ function Index() {
 
       {stage === "open" && (
         <>
-          <div className="fixed bottom-4 left-4 z-30 sm:bottom-6 sm:left-6">
-            <button onClick={() => setAutoScroll((value) => !value)} className="control-pill px-4" aria-label={autoScroll ? "Pause automatic scrolling" : "Resume automatic scrolling"}>
-              {autoScroll ? <Pause size={15} /> : <Play size={15} />}
-              <span className="text-[10px] uppercase tracking-[0.18em]">{autoScroll ? "Pause tour" : "Auto tour"}</span>
-            </button>
-          </div>
           <div className="fixed bottom-4 right-4 z-30 sm:bottom-6 sm:right-6">
             <button
               onClick={() => void toggleMusic()}
