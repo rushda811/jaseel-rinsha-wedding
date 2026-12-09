@@ -523,22 +523,36 @@ Fathima Rinsha    </h3>
                 </div>
               </section>
             </Reveal>
-<Section>
-  <Card className="py-20 sm:py-28">
-    <Flowers left={flower2b} right={flower8} faded />
-
-    <p className="font-arabic text-2xl leading-loose text-cocoa sm:text-3xl" dir="rtl">
+<Reveal className="mt-24 sm:mt-32">
+  <Frame
+    deco={
+      <>
+        <img
+          src={f2}
+          alt=""
+          loading="lazy"
+          className="floral-shadow pointer-events-none absolute -left-12 -top-12 z-10 w-40 sm:-left-16 sm:w-52"
+        />
+        <img
+          src={f3}
+          alt=""
+          loading="lazy"
+          className="floral-shadow pointer-events-none absolute -bottom-12 -right-12 z-10 w-40 sm:-right-16 sm:w-52"
+        />
+      </>
+    }
+  >
+    <p className="font-serif text-2xl leading-[2] text-gold sm:text-3xl" dir="rtl">
       وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
     </p>
 
-    <Divider />
+    <Line light />
 
-    <p className="italic text-lg text-cocoa">
-      "And among His signs is that He created for you spouses from among yourselves, that you may find comfort in them, and He placed between you affection and mercy."
+    <p className="text-base italic leading-relaxed text-ivory/85 sm:text-lg">
+      “And among His signs is that He created for you spouses from among yourselves, that you may find comfort in them, and He placed between you affection and mercy.”
     </p>
-
-  </Card>
-</Section>
+  </Frame>
+</Reveal>
        
 <Reveal className="relative mt-24 text-center">
   <div className="relative z-10 -mb-2 pb-8">
