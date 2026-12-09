@@ -11,17 +11,34 @@ import leaf from "@/assets/leaf-decoration.webp";
 import music from "@/assets/wedding-music.mp3";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Jaseel & Rinsha — January 10, 2027" },
-      { name: "description", content: "You are invited to the wedding of Jaseel & Rinsha in Mallorca." },
-      { property: "og:title", content: "Jaseel & Rinsha — January 10, 2027" },
-      { property: "og:description", content: "You are invited to the wedding of Jaseel & Rinsha in Mallorca." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
-  component: Index,
+head: () => ({
+  meta: [
+    { title: "Jaseel & Rinsha — January 10, 2027" },
+    {
+      name: "description",
+      content: "You are cordially invited to celebrate the wedding of Mohamed Jaseel & Fathima Rinsha on January 10, 2027, at JAZEEEA Convention Centre.",
+    },
+    { property: "og:title", content: "Jaseel & Rinsha — January 10, 2027" },
+    {
+      property: "og:description",
+      content: "Join us in celebrating the wedding of Mohamed Jaseel & Fathima Rinsha on January 10, 2027.",
+    },
+    { property: "og:type", content: "website" },
+    {
+      property: "og:image",
+      content: "https://jaseel-rinsha-wedding.vercel.app/wedding-preview.jpg",
+    },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "630" },
+    { property: "og:image:alt", content: "Jaseel & Rinsha Wedding Invitation" },
+    { name: "twitter:card", content: "summary_large_image" },
+    {
+      name: "twitter:image",
+      content: "https://jaseel-rinsha-wedding.vercel.app/wedding-preview.jpg",
+    },
+  ],
+}),
+component: Index,
 });
 
 const WEDDING = new Date("2027-01-10T11:30:00+05:30").getTime();
@@ -424,7 +441,7 @@ Fathima Rinsha    </h3>
     Sunday
   </p>
 
-  <div className="mt-4 flex h-24 w-32 items-center justify-center">
+<div className="mt-0 flex h-24 w-32 items-center justify-center">
     <span className="font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
       10
     </span>
