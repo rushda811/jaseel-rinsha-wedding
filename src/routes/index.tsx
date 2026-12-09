@@ -419,7 +419,6 @@ Fathima Rinsha    </h3>
     <p className="mt-6 text-xs font-semibold tracking-[0.35em] text-gold sm:text-sm">
       WEDDING CEREMONY
     </p>
-    <div className="mx-auto my-4 h-px w-20 bg-gold/60" />
 
 <div className="relative mt-7 flex flex-col items-center text-center">
   <p className="font-serif text-xs font-semibold uppercase tracking-[0.4em] text-gold">
@@ -436,7 +435,6 @@ Fathima Rinsha    </h3>
     January 2027
   </p>
 
-  <div className="my-4 h-px w-16 bg-gold/60" />
 </div>
 
     <Line light />
