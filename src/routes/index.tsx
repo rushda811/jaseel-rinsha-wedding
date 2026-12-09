@@ -10,7 +10,7 @@ import line from "@/assets/golden-line.webp";
 import leaf from "@/assets/leaf-decoration.webp";
 import music from "@/assets/wedding-music.mp3";
 import venue from "@/assets/venue.webp";
-import couple from "@/assets/couple.png";
+import couple from "@/assets/couple.webp";
 
 export const Route = createFileRoute("/")({
 head: () => ({
@@ -427,9 +427,9 @@ function Index() {
 
       <Line light />
 
-  <p className="mt-5 text-xl uppercase tracking-[0.4em] text-ivory/65 sm:text-2xl">
-  10 · 01 · 2027
-</p>
+      <p className="mt-5 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
+        10 · 01 · 2027
+      </p>
     </div>
 
   </section>
