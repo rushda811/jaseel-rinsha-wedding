@@ -10,6 +10,7 @@ import line from "@/assets/golden-line.webp";
 import leaf from "@/assets/leaf-decoration.webp";
 import music from "@/assets/wedding-music.mp3";
 import venue from "@/assets/venue.webp";
+import couple from "@/assets/couple.png";
 
 export const Route = createFileRoute("/")({
 head: () => ({
@@ -398,26 +399,41 @@ function Index() {
               {musicOn ? <Volume2 size={19} /> : <VolumeX size={19} />}
             </button>
           </div>
-<Reveal className="pt-16 sm:pt-24">
-     <Frame
-                deco={
-                  <>
-<img src={f1} alt="" className="floral-shadow pointer-events-none absolute -left-10 -top-12 z-10 w-56 sm:-left-14 sm:-top-16 sm:w-72" />
+<Reveal className="pt-12 sm:pt-16">
+  <section className="relative flex min-h-[90svh] flex-col items-center justify-center px-4 py-10 text-center">
 
-<img src={f2} alt="" className="floral-shadow pointer-events-none absolute -bottom-12 -right-10 z-10 w-56 sm:-bottom-16 sm:-right-14 sm:w-72"/> 
-                  </>
-                }
-              >
-                <Line light />
-                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Jaseel</h1>
-                <p className="my-1 font-script text-5xl text-ivory/85">&amp;</p>
-                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Rinsha</h1>
-                <Line light />
-<p className="mt-7 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
-  10 · 01 · 2027
-</p>
-</Frame>
-            </Reveal>
+    {/* Couple image */}
+    <div className="w-[min(90vw,440px)]">
+      <img
+        src={couple}
+        alt="Mohamed Jaseel and Fathima Rinsha"
+        className="block h-auto w-full object-contain drop-shadow-2xl"
+      />
+    </div>
+
+    {/* Names below the image */}
+    <div className="mt-5 text-center sm:mt-7">
+      <h1 className="font-script text-6xl leading-tight text-ivory sm:text-7xl">
+        Jaseel
+      </h1>
+
+      <span className="my-1 block font-script text-4xl text-gold sm:text-5xl">
+        &amp;
+      </span>
+
+      <h1 className="font-script text-6xl leading-tight text-ivory sm:text-7xl">
+        Rinsha
+      </h1>
+
+      <Line light />
+
+      <p className="mt-5 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
+        10 · 01 · 2027
+      </p>
+    </div>
+
+  </section>
+</Reveal>
 
 <Reveal className="mt-36 sm:mt-44">
   <Frame
@@ -462,7 +478,7 @@ function Index() {
 Mohamed Jaseel
     </h3>
     <p className="mt-4 text-l uppercase tracking-[0.25em] text-gold">Son of</p>
-    <p className="mt-2 text-base text-ivory/90">Jashimudheen MT  &amp; Sajeena Mol Pt</p>
+    <p className="mt-2 text-base text-ivory/90">Jashimudheen MT  &amp; Sajna Pt</p>
     <p className="mt-2 text-sm leading-relaxed text-ivory/70">
       Manayam Thodi (H), Vengara,
       <br />
