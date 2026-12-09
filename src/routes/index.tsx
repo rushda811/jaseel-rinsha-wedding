@@ -460,7 +460,7 @@ Fathima Rinsha    </h3>
                 <Line light />
                 <p className="italic text-ivory/80">The reception will take place at:</p>
 <div className="mt-8 text-center">
-  <p className="font-serif text-4xl font-semibold tracking-wider text-gold">
+  <p className="font-serif text-5xl font-semibold tracking-wider text-gold">
     11:30 AM
   </p>
 
@@ -469,9 +469,9 @@ Fathima Rinsha    </h3>
       Sunday
     </span>
 
-<span className="flex h-20 w-20 items-center justify-center border-y-2 border-gold font-serif text-5xl font-bold text-gold">
-  10
-</span>
+    <span className="font-serif text-5xl font-bold text-gold">
+      10
+    </span>
 
     <span className="text-xs font-semibold uppercase tracking-[0.2em] text-ivory/75">
       January
@@ -481,7 +481,7 @@ Fathima Rinsha    </h3>
   <p className="mt-4 font-serif text-lg tracking-[0.35em] text-ivory/75">
     2027
   </p>
-</div>         
+</div>      
                 <h3 className="mt-12 font-script text-5xl text-ivory">Countdown</h3>
                 <Countdown />
                 <Calendar />
