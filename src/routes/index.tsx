@@ -518,13 +518,13 @@ Fathima Rinsha    </h3>
     deco={
       <>
         <img
-          src={f2}
+          src={f1}
           alt=""
           loading="lazy"
           className="floral-shadow pointer-events-none absolute -left-12 -top-12 z-10 w-40 sm:-left-16 sm:w-52"
         />
         <img
-          src={f3}
+          src={f2}
           alt=""
           loading="lazy"
           className="floral-shadow pointer-events-none absolute -bottom-12 -right-12 z-10 w-40 sm:-right-16 sm:w-52"
