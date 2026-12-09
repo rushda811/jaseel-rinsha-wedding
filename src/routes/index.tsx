@@ -246,25 +246,10 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
           <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-14 -right-14 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
           <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Jaseel <span className="text-4xl">&amp;</span> Rinsha</h1>
           <div className="relative mx-auto my-8 h-px w-20 bg-gold/55" />
-<div className="relative mt-2 flex flex-col items-center text-center">
-  <p className="font-serif text-xs font-semibold uppercase tracking-[0.4em] text-gold">
-    Sunday
-  </p>
-
-  <p className="mt-1 font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
-    10
-  </p>
-
-  <p className="mt-2 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
-    January 2027
-  </p>
-
-  <div className="my-4 h-px w-16 bg-gold/60" />
-
-  <p className="text-xs uppercase tracking-[0.3em] text-ivory/80">
-    11:30 AM
-  </p>
-</div>          <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
+<p className="mt-7 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
+  10 · 01 · 2027
+</p>
+        <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
           <button
             onClick={onOpen}
             className="invite-button relative mt-12 inline-flex items-center gap-3 rounded-full border border-gold/65 bg-wine px-8 py-3.5 text-[11px] uppercase tracking-[0.25em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
@@ -438,19 +423,22 @@ Fathima Rinsha    </h3>
     </p>
     <div className="mx-auto my-4 h-px w-20 bg-gold/60" />
 
-    <p className="font-serif text-2xl font-semibold tracking-wide text-ivory sm:text-4xl">
-      JAZEEEA
-    </p>
-    <p className="mt-2 text-lg tracking-[0.15em] text-ivory/85 sm:text-xl">
-      CONVENTION CENTRE
-    </p>
+<div className="relative mt-7 flex flex-col items-center text-center">
+  <p className="font-serif text-xs font-semibold uppercase tracking-[0.4em] text-gold">
+    Sunday
+  </p>
 
-    <div className="mt-7 flex items-center justify-center gap-4 text-ivory">
-      <span className="text-sm tracking-[0.15em]">SUNDAY</span>
-      <span className="border-x border-gold/60 px-5 text-5xl">10</span>
-      <span className="text-sm tracking-[0.15em]">JANUARY</span>
-    </div>
-    <p className="mt-3 tracking-[0.35em] text-ivory/75">2027</p>
+  <p className="mt-1 font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
+    10
+  </p>
+
+  <p className="mt-2 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
+    January 2027
+  </p>
+
+  <div className="my-4 h-px w-16 bg-gold/60" />
+
+</div>
 
     <Line light />
   </Frame>
@@ -473,8 +461,10 @@ Fathima Rinsha    </h3>
                 <h2 className="text-2xl tracking-[0.3em] text-ivory">RECEPTION INFO</h2>
                 <Line light />
                 <p className="italic text-ivory/80">The reception will take place at:</p>
-<p className="mt-5 text-4xl text-ivory">11:30 AM</p>                <div className="mt-5 flex items-center justify-center gap-4 tracking-[0.16em] text-ivory">
-                  <span>SUNDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>January</span>
+<div className="mt-6">
+  <p className="font-serif text-4xl font-semibold tracking-wider text-gold">
+    11:30 AM
+  </p>                  <span>SUNDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>January</span>
                 </div>
                 <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>               
                 <h3 className="mt-12 font-script text-5xl text-ivory">Countdown</h3>
