@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Crown, MapPin, Music2, Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { Crown, MapPin, Volume2, VolumeX } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import bg from "@/assets/background.webp";
 import f1 from "@/assets/flower1-decoration.webp";
@@ -274,8 +274,6 @@ function Index() {
   }, [stage]);
 
   useEffect(() => {
-    if (stage !== "open") return;
-    const stopTour = () => setAutoScroll(false);
     window.addEventListener("wheel", stopTour, { passive: true });
     window.addEventListener("touchmove", stopTour, { passive: true });
     window.addEventListener("keydown", stopTour);
@@ -287,7 +285,6 @@ function Index() {
   }, [stage]);
 
   useEffect(() => {
-    if (stage !== "open" || !autoScroll) return;
     let animationFrame = 0;
     let previous = performance.now();
     const startTimer = window.setTimeout(() => {
@@ -380,6 +377,7 @@ function Index() {
 <p className="mt-7 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
   10 · 01 · 2027
 </p>
+</Frame>
             </Reveal>
 
            
