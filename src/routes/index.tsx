@@ -426,16 +426,17 @@ Fathima Rinsha    </h3>
     Sunday
   </p>
 
-  <p className="mt-1 font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
-    10
-  </p>
+  <div className="mt-4 flex h-28 w-28 items-center justify-center rounded-full border-2 border-gold bg-gold/10 shadow-[0_0_25px_rgba(212,175,55,0.18)] sm:h-32 sm:w-32">
+    <span className="font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
+      10
+    </span>
+  </div>
 
-  <p className="mt-2 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
+  <p className="mt-4 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
     January 2027
   </p>
 
   <div className="my-4 h-px w-16 bg-gold/60" />
-
 </div>
 
     <Line light />
@@ -459,12 +460,29 @@ Fathima Rinsha    </h3>
                 <h2 className="text-2xl tracking-[0.3em] text-ivory">RECEPTION INFO</h2>
                 <Line light />
                 <p className="italic text-ivory/80">The reception will take place at:</p>
-<div className="mt-6">
+<div className="mt-8 text-center">
   <p className="font-serif text-4xl font-semibold tracking-wider text-gold">
     11:30 AM
-  </p>                  <span>SUNDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>January</span>
-                </div>
-                <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>               
+  </p>
+
+  <div className="mt-7 flex items-center justify-center gap-5">
+    <span className="text-xs font-semibold uppercase tracking-[0.3em] text-ivory/75">
+      Sunday
+    </span>
+
+    <span className="flex h-20 w-20 items-center justify-center rounded-full border-2 border-gold bg-gold/10 font-serif text-5xl font-bold text-gold shadow-[0_0_20px_rgba(212,175,55,0.18)]">
+      10
+    </span>
+
+    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-ivory/75">
+      January
+    </span>
+  </div>
+
+  <p className="mt-4 font-serif text-lg tracking-[0.35em] text-ivory/75">
+    2027
+  </p>
+</div>         
                 <h3 className="mt-12 font-script text-5xl text-ivory">Countdown</h3>
                 <Countdown />
                 <Calendar />
