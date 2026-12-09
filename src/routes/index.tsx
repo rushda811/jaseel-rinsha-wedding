@@ -273,38 +273,6 @@ function Index() {
     };
   }, [stage]);
 
-  useEffect(() => {
-    window.addEventListener("wheel", stopTour, { passive: true });
-    window.addEventListener("touchmove", stopTour, { passive: true });
-    window.addEventListener("keydown", stopTour);
-    return () => {
-      window.removeEventListener("wheel", stopTour);
-      window.removeEventListener("touchmove", stopTour);
-      window.removeEventListener("keydown", stopTour);
-    };
-  }, [stage]);
-
-  useEffect(() => {
-    let animationFrame = 0;
-    let previous = performance.now();
-    const startTimer = window.setTimeout(() => {
-      const glide = (time: number) => {
-        const elapsed = Math.min(time - previous, 40);
-        previous = time;
-        window.scrollBy(0, elapsed * 0.022);
-        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) {
-          setAutoScroll(false);
-          return;
-        }
-        animationFrame = requestAnimationFrame(glide);
-      };
-      animationFrame = requestAnimationFrame(glide);
-    }, 1800);
-    return () => {
-      window.clearTimeout(startTimer);
-      cancelAnimationFrame(animationFrame);
-    };
-  }, [stage, autoScroll]);
 
   const openInvitation = () => {
     setStage("leaving");
@@ -492,9 +460,7 @@ Fathima Rinsha    </h3>
 <p className="mt-5 text-4xl text-ivory">11:30 AM</p>                <div className="mt-5 flex items-center justify-center gap-4 tracking-[0.16em] text-ivory">
                   <span>SUNDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>January</span>
                 </div>
-                <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>
-                <div className="mx-auto mt-10 grid max-w-xs grid-cols-2 gap-4">
-                </div>
+                <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>               
                 <h3 className="mt-12 font-script text-5xl text-ivory">Countdown</h3>
                 <Countdown />
                 <Calendar />
