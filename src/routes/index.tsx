@@ -520,7 +520,6 @@ Fathima Rinsha    </h3>
   <MapPin size={16} />
   Open location
 </a>
-                </div>
               </section>
             </Reveal>
 <Reveal className="mt-24 sm:mt-32">
