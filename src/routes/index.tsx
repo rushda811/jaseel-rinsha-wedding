@@ -424,10 +424,11 @@ Fathima Rinsha    </h3>
     Sunday
   </p>
 
-<div className="mt-4 flex h-24 w-32 items-center justify-center border-y border-gold/70">
-  <span className="font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
-    10
-  </span>
+  <div className="mt-4 flex h-24 w-32 items-center justify-center">
+    <span className="font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
+      10
+    </span>
+  </div>
 </div>
 
   <p className="mt-4 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
