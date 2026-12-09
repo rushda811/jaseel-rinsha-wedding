@@ -426,11 +426,11 @@ Fathima Rinsha    </h3>
     Sunday
   </p>
 
-  <div className="mt-4 flex h-28 w-28 items-center justify-center rounded-full border-2 border-gold bg-gold/10 shadow-[0_0_25px_rgba(212,175,55,0.18)] sm:h-32 sm:w-32">
-    <span className="font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
-      10
-    </span>
-  </div>
+<div className="mt-4 flex h-24 w-32 items-center justify-center border-y border-gold/70">
+  <span className="font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
+    10
+  </span>
+</div>
 
   <p className="mt-4 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
     January 2027
@@ -456,7 +456,6 @@ Fathima Rinsha    </h3>
                   </>
                 }
               >
-                <p className="mb-3 text-[10px] uppercase tracking-[0.4em] text-ivory/55">Dinner &amp; celebration</p>
                 <h2 className="text-2xl tracking-[0.3em] text-ivory">RECEPTION INFO</h2>
                 <Line light />
                 <p className="italic text-ivory/80">The reception will take place at:</p>
@@ -469,7 +468,7 @@ Fathima Rinsha    </h3>
     <span className="text-xs font-semibold uppercase tracking-[0.3em] text-ivory/75">
       Sunday
     </span>
-    
+
 <span className="flex h-20 w-20 items-center justify-center border-y-2 border-gold font-serif text-5xl font-bold text-gold">
   10
 </span>
