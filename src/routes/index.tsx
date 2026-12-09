@@ -13,7 +13,7 @@ import music from "@/assets/wedding-music.mp3";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Jaseel & Rinsha — January 09, 2027" },
+      { title: "Jaseel & Rinsha — January 10, 2027" },
       { name: "description", content: "You are invited to the wedding of Jaseel & Rinsha in Mallorca." },
       { property: "og:title", content: "Jaseel & Rinsha — January 10, 2027" },
       { property: "og:description", content: "You are invited to the wedding of Jaseel & Rinsha in Mallorca." },
@@ -24,8 +24,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const WEDDING = new Date("2027-07-10T18:30:00+02:00").getTime();
-const VENUE = "Castell Son Claret, Mallorca, Spain";
+const WEDDING = new Date("2027-01-10T18:30:00+01:00").getTime();const VENUE = "Castell Son Claret, Mallorca, Spain";
 const MAP_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(VENUE)}`;
 
 function Stars() {
@@ -206,7 +205,7 @@ function Countdown() {
 }
 
 function Calendar() {
-  const first = new Date(2027, 6, 1).getDay();
+const first = new Date(2027, 0, 1).getDay();
   const cells: (number | null)[] = [...Array(first).fill(null), ...Array.from({ length: 31 }, (_, index) => index + 1)];
 
   return (
@@ -400,44 +399,104 @@ function Index() {
                 <p className="my-1 font-script text-5xl text-ivory/85">&amp;</p>
                 <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Rinsha</h1>
                 <Line light />
-                <p className="mt-7 text-[11px] uppercase tracking-[0.4em] text-ivory/65">10 · 07 · 2027</p>
-              </Frame>
+<p className="mt-7 text-[11px] uppercase tracking-[0.4em] text-ivory/65">10 · 01 · 2027</p>              </Frame>
             </Reveal>
 
-            <Reveal className="mt-36 sm:mt-44">
-              <Frame
-                deco={
-                  <>
-                    <img src={f2} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -left-12 z-10 w-44 sm:-left-16 sm:w-56" />
-                    <img src={leaf} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -right-12 top-1/2 z-10 w-28 -translate-y-1/2 sm:-right-16 sm:w-36" />
-                  </>
-                }
-              >
-                <p className="mb-3 text-[10px] uppercase tracking-[0.4em] text-ivory/55">When &amp; where</p>
-                <h2 className="text-2xl tracking-[0.3em] text-ivory">CEREMONY INFO</h2>
-                <Line light />
-                <div className="grid gap-8 sm:grid-cols-2">
-                  <div>
-                    <p className="font-semibold text-ivory">Mr. &amp; Mrs. Jaseel Iglesias<br />Rinsha Iglesias</p>
-                    <p className="mt-2 text-base leading-relaxed text-ivory/70">Finca Son Berga, Es Capdellà, Calvià, Mallorca</p>
-                  </div>
-                  <div>
-                    <p className="font-semibold text-ivory">Mr. &amp; Mrs. Jaseel Montero<br />Rinsha Montero</p>
-                    <p className="mt-2 text-base leading-relaxed text-ivory/70">No. 42, Carrer de la Missió, Palma, Mallorca, Spain</p>
-                  </div>
-                </div>
-                <p className="mt-12 text-sm leading-7 tracking-[0.18em] text-ivory/85">WE JOYFULLY ANNOUNCE<br />THE WEDDING OF OUR CHILDREN</p>
-                <p className="mt-8 font-script text-5xl text-ivory sm:text-6xl">Jaseel Iglesias</p>
-                <p className="my-1 font-script text-4xl text-ivory/80">&amp;</p>
-                <p className="font-script text-5xl text-ivory sm:text-6xl">Rinsha Montero</p>
-                <div className="mx-auto my-10 h-px w-20 bg-gold/60" />
-                <p className="text-sm tracking-[0.3em] text-ivory/80">WEDDING CEREMONY</p>
-                <p className="mt-3 text-2xl italic text-ivory">Santuari de Sant Salvador</p>
-                <p className="mt-5 text-sm uppercase tracking-[0.25em] text-ivory/75">At 18:30</p>
-                <p className="mt-5 text-lg tracking-[0.16em] text-ivory">SATURDAY <span className="mx-2 text-gold">|</span> <span className="text-4xl">10</span> <span className="mx-2 text-gold">|</span> January</p>
-                <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>
-              </Frame>
-            </Reveal>
+           
+<Reveal className="mt-36 sm:mt-44">
+  <Frame
+    deco={
+      <>
+        <img src={f2} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -left-12 z-10 w-44 sm:-left-16 sm:w-56" />
+        <img src={leaf} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -right-12 top-1/2 z-10 w-28 -translate-y-1/2 sm:-right-16 sm:w-36" />
+      </>
+    }
+  >
+    <p className="mb-3 text-[10px] uppercase tracking-[0.4em] text-ivory/55">
+      Together with their families
+    </p>
+
+    <h2 className="font-script text-5xl text-ivory sm:text-6xl">
+      Ceremony Info
+    </h2>
+
+    <Line light />
+
+    {/* Quranic Verse */}
+    <div className="mx-auto mt-8 max-w-lg px-2">
+      <p className="font-serif text-2xl leading-[2] text-gold sm:text-3xl" dir="rtl">
+        وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ
+        أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
+      </p>
+      <p className="mt-5 text-sm italic leading-relaxed text-ivory/80 sm:text-base">
+        “And among His signs is that He created for you spouses from among yourselves so that you may find comfort in them.”
+      </p>
+      <p className="mt-3 text-xs tracking-widest text-gold">
+        SURAH AR-RUM · 30:21
+      </p>
+    </div>
+
+    <Line light />
+
+    <p className="mt-7 font-script text-3xl leading-snug text-ivory sm:text-4xl">
+      With hearts full of happiness,
+      <br />
+      we announce our wedding
+    </p>
+
+    {/* Bride */}
+    <h3 className="mt-10 font-script text-5xl text-ivory sm:text-6xl">
+      Fathima Rinsha
+    </h3>
+    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold">Daughter of</p>
+    <p className="mt-2 text-base text-ivory/90">Rasheed &amp; Zeenath</p>
+    <p className="mt-2 text-sm leading-relaxed text-ivory/70">
+      Cholakkal House, Irumbuchola,
+      <br />
+      PO AR Nagar
+    </p>
+
+    <p className="my-7 font-script text-5xl text-gold">&amp;</p>
+
+    {/* Groom */}
+    <h3 className="font-script text-5xl text-ivory sm:text-6xl">
+      Mohamed Jaseel
+    </h3>
+    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold">Son of</p>
+    <p className="mt-2 text-base text-ivory/90">
+      Jashimudheen MT &amp; Sajeena Mol Pt
+    </p>
+    <p className="mt-2 text-sm leading-relaxed text-ivory/70">
+      Manayam Thodi (H), Vengara,
+      <br />
+      PO Vengara, Malappuram
+    </p>
+
+    <Line light />
+
+    {/* Venue and date */}
+    <p className="mt-6 text-xs font-semibold tracking-[0.35em] text-gold sm:text-sm">
+      WEDDING CEREMONY
+    </p>
+    <div className="mx-auto my-4 h-px w-20 bg-gold/60" />
+
+    <p className="font-serif text-2xl font-semibold tracking-wide text-ivory sm:text-4xl">
+      JAZEEEA
+    </p>
+    <p className="mt-2 text-lg tracking-[0.15em] text-ivory/85 sm:text-xl">
+      CONVENTION CENTRE
+    </p>
+
+    <div className="mt-7 flex items-center justify-center gap-4 text-ivory">
+      <span className="text-sm tracking-[0.15em]">SUNDAY</span>
+      <span className="border-x border-gold/60 px-5 text-5xl">10</span>
+      <span className="text-sm tracking-[0.15em]">JANUARY</span>
+    </div>
+    <p className="mt-3 tracking-[0.35em] text-ivory/75">2027</p>
+
+    <Line light />
+  </Frame>
+</Reveal>
 
             <Reveal className="my-24 sm:my-32">
               <img src={f3} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(82%,540px)]" />
