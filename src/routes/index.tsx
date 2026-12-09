@@ -442,8 +442,8 @@ Fathima Rinsha    </h3>
   </Frame>
 </Reveal>
 
-            <Reveal className="my-24 sm:my-32">
-              <img src={f3} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(82%,540px)]" />
+<Reveal className="pt-8 sm:pt-10">
+                <img src={f3} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(82%,540px)]" />
             </Reveal>
 
             <Reveal>
