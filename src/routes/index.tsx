@@ -363,14 +363,14 @@ function Index() {
 </Frame>
             </Reveal>
 
-            <div className="flex flex-col items-center gap-2 py-10 text-gold/80">
-              <span className="text-[10px] uppercase tracking-[0.8em]">
-                Scroll to explore
-              </span>
-              <span className="animate-bounce text-xl">↓</span>
-            </div>
+<div className="flex flex-col items-center gap-2 pt-6 pb-2 text-gold/80">
+  <span className="text-[10px] uppercase tracking-[0.8em]">
+    Scroll to explore
+  </span>
+  <span className="animate-bounce text-xl">↓</span>
+</div>
 
-<Reveal className="mt-36 sm:mt-44">
+<Reveal className="mt-20 sm:mt-28">
   <Frame
     deco={
       <>
