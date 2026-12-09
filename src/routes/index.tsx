@@ -326,43 +326,26 @@ function Index() {
               {musicOn ? <Volume2 size={19} /> : <VolumeX size={19} />}
             </button>
           </div>
+            <Reveal>
+              <Frame
+                deco={
+                  <>
+<img src={f1} alt="" className="floral-shadow pointer-events-none absolute -left-8 -top-10 z-10 w-44 sm:-left-10 sm:-top-12 sm:w-60" />
 
-<Reveal className="mt-8 sm:mt-10">
-  <section className="relative mx-auto w-[min(88%,680px)] border border-gold/70">
-    <div className="relative px-6 py-16 text-center sm:px-14 sm:py-20">
-      <Line light />
-
-      <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">
-        Jaseel
-      </h1>
-
-      <p className="my-1 font-script text-5xl text-ivory/85">&amp;</p>
-
-      <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">
-        Rinsha
-      </h1>
-
-      <Line light />
-
-      <p className="mt-7 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
-        10 · 01 · 2027
-      </p>
-    </div>
-
-    <img
-      src={f1}
-      alt=""
-      className="floral-shadow pointer-events-none absolute -left-8 -top-10 z-10 w-44 sm:-left-10 sm:-top-12 sm:w-60"
-    />
-
-    <img
-      src={f2}
-      alt=""
-      className="floral-shadow pointer-events-none absolute -bottom-10 -right-8 z-10 w-44 sm:-bottom-12 sm:-right-10 sm:w-60"
-    />
-  </section>
-</Reveal>
-
+<img src={f2} alt="" className="floral-shadow pointer-events-none absolute -bottom-10 -right-8 z-10 w-44 sm:-bottom-12 sm:-right-10 sm:w-60" /> 
+                  </>
+                }
+              >
+                <Line light />
+                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Jaseel</h1>
+                <p className="my-1 font-script text-5xl text-ivory/85">&amp;</p>
+                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Rinsha</h1>
+                <Line light />
+<p className="mt-7 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
+  10 · 01 · 2027
+</p>
+</Frame>
+            </Reveal>
 
            
 <Reveal className="mt-36 sm:mt-44">
