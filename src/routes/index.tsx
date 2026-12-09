@@ -558,11 +558,6 @@ Fathima Rinsha    </h3>
             
 <Reveal className="mt-24 sm:mt-32">
   <section className="luxury-frame relative mx-auto w-[min(88%,620px)] rounded-2xl border border-gold/60 bg-wine-deep/45 px-5 py-10 text-center shadow-xl sm:px-10 sm:py-12">
-
-    <p className="text-[10px] uppercase tracking-[0.4em] text-gold/80">
-      Find us here
-    </p>
-
     <h2 className="mt-3 font-serif text-2xl tracking-[0.12em] text-ivory sm:text-3xl">
       Wedding Venue
     </h2>
