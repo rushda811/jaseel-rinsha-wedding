@@ -9,6 +9,7 @@ import f4 from "@/assets/flower4-bottom.webp";
 import line from "@/assets/golden-line.webp";
 import leaf from "@/assets/leaf-decoration.webp";
 import music from "@/assets/wedding-music.mp3";
+import venue from "@/assets/venue.webp";
 
 export const Route = createFileRoute("/")({
 head: () => ({
@@ -577,7 +578,7 @@ Fathima Rinsha    </h3>
 
 <div className="mx-auto mt-7 w-full max-w-lg overflow-hidden rounded-xl border border-gold/40">
   <img
-    src="/venue.webp"
+    src={venue}
     alt="JAZEEEA Convention Centre"
     className="h-52 w-full object-cover sm:h-64"
     loading="lazy"
