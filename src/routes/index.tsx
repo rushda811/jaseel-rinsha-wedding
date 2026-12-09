@@ -434,9 +434,6 @@ Fathima Rinsha    </h3>
   <p className="mt-4 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
     January 2027
   </p>
-
-</div>
-
     <Line light />
   </Frame>
 </Reveal>
