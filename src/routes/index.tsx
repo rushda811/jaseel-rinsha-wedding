@@ -155,8 +155,10 @@ function Reveal({ children, className = "", delay = 0 }: { children: ReactNode; 
 function Frame({ children, deco, className = "" }: { children: ReactNode; deco: ReactNode; className?: string }) {
   return (
     <section className={`relative mx-auto w-[min(88%,680px)] ${className}`}>
-      <div className="luxury-frame relative rounded-[2rem] border border-gold/70">
-        <div className="relative px-6 py-16 text-center sm:px-14 sm:py-20">{children}</div>
+      <div className="relative border border-gold/70">
+        <div className="relative px-6 py-16 text-center sm:px-14 sm:py-20">
+          {children}
+        </div>
       </div>
       {deco}
     </section>
@@ -490,11 +492,6 @@ Fathima Rinsha    </h3>
 
             <Reveal className="mt-36 sm:mt-44">
               <section className="luxury-frame relative mx-auto w-[min(92%,720px)] rounded-[2rem] border border-gold/70 bg-wine-deep/45 text-center shadow-2xl">
-                <div className="p-6 sm:p-10">
-          <p className="text-[10px] uppercase tracking-[0.4em] text-ivory/55">
-  Join us to celebrate
-</p>
-
 <h2 className="mt-4 text-2xl uppercase tracking-[0.18em] text-ivory">
   Wedding Venue
 </h2>
