@@ -352,8 +352,8 @@ function Index() {
   <Frame
     deco={
       <>
-        <img src={f2} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -left-12 z-10 w-44 sm:-left-16 sm:w-56" />
-        <img src={leaf} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -right-12 top-1/2 z-10 w-28 -translate-y-1/2 sm:-right-16 sm:w-36" />
+        <img src={f2} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -right-12 z-10 w-44 sm:-left-16 sm:w-56" />
+        <img src={leaf} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -left-12 top-1/2 z-10 w-28 -translate-y-1/2 sm:-right-16 sm:w-36" />
       </>
     }
   >
