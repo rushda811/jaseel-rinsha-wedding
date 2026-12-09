@@ -241,8 +241,9 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
   return (
     <div className={`fixed inset-0 z-40 flex items-center justify-center overflow-hidden bg-wine p-5 ${leaving ? "cover-leaving" : ""}`}>
       <div className="absolute inset-0 opacity-60" style={{ backgroundImage: `url(${bg})`, backgroundSize: "100% auto" }} />
-<div className="cover-card relative mt-6 flex h-[min(78svh,760px)] min-h-[520px] w-[min(86vw,420px)] flex-col justify-center overflow-visible rounded-[2rem] bg-wine text-center shadow-2xl sm:mt-0">        <div className="floral-shadow pointer-events-none absolute -left-20 -top-20 w-60 sm:-left-24 sm:-top-24 sm:w-80">
-            <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-20 -right-20 w-60 sm:-bottom-24 sm:-right-24 sm:w-80" />
+<div className="cover-card relative mt-6 flex h-[min(78svh,760px)] min-h-[520px] w-[min(86vw,420px)] flex-col justify-center overflow-visible rounded-[2rem] bg-wine text-center shadow-2xl sm:mt-0">        <div className="relative flex flex-1 flex-col items-center justify-center px-7 py-14 sm:px-10">
+          <img src={f1} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -left-24 -top-14 w-44 sm:-left-16 sm:-top-20 sm:w-60" />
+          <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-14 -right-14 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
           <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Jaseel <span className="text-4xl">&amp;</span> Rinsha</h1>
           <div className="relative mx-auto my-8 h-px w-20 bg-gold/55" />
         <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
