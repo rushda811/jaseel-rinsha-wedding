@@ -575,11 +575,13 @@ Fathima Rinsha    </h3>
       </p>
     </div>
 
-<div className="mx-auto mt-7 flex h-36 w-full max-w-lg flex-col items-center justify-center rounded-xl border border-gold/40 bg-wine-deep/50">
-  <MapPin size={32} className="text-gold" strokeWidth={1.2} />
-  <p className="mt-3 text-xs uppercase tracking-[0.3em] text-ivory/70">
-    JAZEEEA Convention Centre
-  </p>
+<div className="mx-auto mt-7 w-full max-w-lg overflow-hidden rounded-xl border border-gold/40">
+  <img
+    src="/venue.webp"
+    alt="JAZEEEA Convention Centre"
+    className="h-52 w-full object-cover sm:h-64"
+    loading="lazy"
+  />
 </div>
 
     <a
