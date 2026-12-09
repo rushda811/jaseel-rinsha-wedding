@@ -287,6 +287,61 @@ function Index() {
       document.body.style.overflow = "";
     };
   }, [stage]);
+  useEffect(() => {
+  if (stage !== "open") return;
+
+  let animationFrame = 0;
+  let startTimer: number;
+  let stopped = false;
+  let lastTime = 0;
+
+  const stopScroll = () => {
+    stopped = true;
+    cancelAnimationFrame(animationFrame);
+    window.clearTimeout(startTimer);
+  };
+
+  const autoScroll = (time: number) => {
+    if (stopped) return;
+
+    if (!lastTime) lastTime = time;
+
+    const delta = time - lastTime;
+    lastTime = time;
+
+    window.scrollBy(0, (delta / 1000) * 18);
+
+    const atBottom =
+      window.scrollY + window.innerHeight >=
+      document.documentElement.scrollHeight - 2;
+
+    if (atBottom) {
+      stopScroll();
+      return;
+    }
+
+    animationFrame = requestAnimationFrame(autoScroll);
+  };
+
+  window.addEventListener("wheel", stopScroll, { passive: true });
+  window.addEventListener("touchstart", stopScroll, { passive: true });
+  window.addEventListener("pointerdown", stopScroll);
+  window.addEventListener("keydown", stopScroll);
+
+  startTimer = window.setTimeout(() => {
+    if (!stopped) {
+      animationFrame = requestAnimationFrame(autoScroll);
+    }
+  }, 1500);
+
+  return () => {
+    stopScroll();
+    window.removeEventListener("wheel", stopScroll);
+    window.removeEventListener("touchstart", stopScroll);
+    window.removeEventListener("pointerdown", stopScroll);
+    window.removeEventListener("keydown", stopScroll);
+  };
+}, [stage]);
 
   const openInvitation = () => {
     setStage("leaving");
@@ -527,14 +582,12 @@ Fathima Rinsha    </h3>
       </p>
     </div>
 
-    <div className="mx-auto mt-7 w-full max-w-lg overflow-hidden rounded-xl border border-gold/40">
-      <iframe
-        title="JAZEEEA Convention Centre map"
-        loading="lazy"
-        className="map-filter block h-52 w-full sm:h-64"
-        src="https://maps.google.com/maps?q=JAZEEEA%20CONVENTION%20CENTRE&output=embed"
-      />
-    </div>
+<div className="mx-auto mt-7 flex h-36 w-full max-w-lg flex-col items-center justify-center rounded-xl border border-gold/40 bg-wine-deep/50">
+  <MapPin size={32} className="text-gold" strokeWidth={1.2} />
+  <p className="mt-3 text-xs uppercase tracking-[0.3em] text-ivory/70">
+    JAZEEEA Convention Centre
+  </p>
+</div>
 
     <a
       href={MAP_LINK}
