@@ -364,7 +364,7 @@ function Index() {
             </Reveal>
 
             <div className="flex flex-col items-center gap-2 py-10 text-gold/80">
-              <span className="text-[10px] uppercase tracking-[0.4em]">
+              <span className="text-[10px] uppercase tracking-[0.8em]">
                 Scroll to explore
               </span>
               <span className="animate-bounce text-xl">↓</span>
