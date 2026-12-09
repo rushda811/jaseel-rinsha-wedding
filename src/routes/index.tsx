@@ -309,7 +309,7 @@ function Index() {
     const delta = time - lastTime;
     lastTime = time;
 
-    window.scrollBy(0, (delta / 1000) * 18);
+    window.scrollBy(0, (delta / 1000) * 25);
 
     const atBottom =
       window.scrollY + window.innerHeight >=
