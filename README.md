@@ -1,12 +1,12 @@
-# Pablo & Martina’s Golden Invitation
+# Jaseel & Rinsha’s Golden Invitation
 
 i need you to create a weddig invite
 that matches the bgclour image i give
-first i need envolope with Pablo&Martina
+first i need envolope with Jaseel&Rinsha
 
 when opens four fointed starts falling 
 
-July 10, 2027
+January 10, 2027
 
 Cordially Invites
 
@@ -17,38 +17,38 @@ when opens i need in hero section
 golden line border with left top corner and right bottom corner with flowers 1 and 2 
 inside you are invited to the weding of 
 with golden line img under it
-Pablo
+Jaseel
 
 &
 
-Martina
+Rinsha
 under same goldenline img
 next section with border golden line with bottom left corner with flower2img  and middle right edge with leaf img
 CEREMONY INFO
 
-Mr. & Mrs.Pablo IglesiasMartina Iglesias
+Mr. & Mrs.Jaseel IglesiasRinsha Iglesias
 
 Finca Son Berga, Es Capdellà, Calvià, Mallorca
 
-Mr. & Mrs.Pablo MonteroMartina Montero
+Mr. & Mrs.Jaseel MonteroRinsha Montero
 
 No. 42, Carrer de la Missió, Palma, Mallorca, Spain
 
 WE JOYFULLY ANNOUNCE
 THE WEDDING OF OUR CHILDREN
 
-Pablo Iglesias
+Jaseel Iglesias
 
 &
 
-Martina Montero
+Rinsha Montero
 
 WEDDING CEREMONY
 Santuari de Sant Salvador
 
 AT 18:30
 
-SATURDAY|10|JULY
+SATURDAY|10|January
 
 2027
 
@@ -64,7 +64,7 @@ SATURDAY
 
 10
 
-JULY
+January
 
 2027
 

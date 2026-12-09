@@ -2,21 +2,21 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Crown, MapPin, Music2, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import bg from "@/assets/background.webp.asset.json";
-import f1 from "@/assets/flower1-decoration.webp.asset.json";
-import f2 from "@/assets/flower2-decoration.webp.asset.json";
-import f3 from "@/assets/flower3-decoration.webp.asset.json";
-import f4 from "@/assets/flower4-bottom.webp.asset.json";
-import line from "@/assets/golden-line.webp.asset.json";
-import leaf from "@/assets/leaf-decoration.webp.asset.json";
-import music from "@/assets/pablo-martina-romantic-instrumental.mp3.asset.json";
+import f1 from "@/assets/flower1-decoration.webp";
+import f2 from "@/assets/flower2-decoration.webp";
+import f3 from "@/assets/flower3-decoration.webp";
+import f4 from "@/assets/flower4-bottom.webp";
+import line from "@/assets/golden-line.webp";
+import leaf from "@/assets/leaf-decoration.webp";
+import music from "@/assets/wedding-music.mp3";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Pablo & Martina — July 10, 2027" },
-      { name: "description", content: "You are invited to the wedding of Pablo & Martina in Mallorca." },
-      { property: "og:title", content: "Pablo & Martina — July 10, 2027" },
-      { property: "og:description", content: "You are invited to the wedding of Pablo & Martina in Mallorca." },
+      { title: "Jaseel & Rinsha — January 09, 2027" },
+      { name: "description", content: "You are invited to the wedding of Jaseel & Rinsha in Mallorca." },
+      { property: "og:title", content: "Jaseel & Rinsha — January 10, 2027" },
+      { property: "og:description", content: "You are invited to the wedding of Jaseel & Rinsha in Mallorca." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -119,7 +119,7 @@ function StarPoppers() {
 function Line({ light = false }: { light?: boolean }) {
   return (
     <img
-      src={line.url}
+      src={line}
       alt=""
       loading="lazy"
       className={`mx-auto my-5 w-56 sm:w-72 ${light ? "line-pearl" : ""}`}
@@ -212,7 +212,7 @@ function Calendar() {
   return (
     <div className="calendar-card mx-auto mt-10 max-w-sm rounded-[1.5rem] border border-gold/60 bg-calendar p-5 text-calendar-foreground shadow-xl sm:p-7">
       <div className="mb-4 flex items-center justify-between border-b border-wine/20 pb-3">
-        <span className="font-serif text-xl tracking-[0.16em]">JULY</span>
+        <span className="font-serif text-xl tracking-[0.16em]">January</span>
         <span className="font-serif text-xl tracking-[0.16em]">2027</span>
       </div>
       <div className="grid grid-cols-7 gap-1 text-sm">
@@ -227,7 +227,7 @@ function Calendar() {
             className={`relative flex aspect-square items-center justify-center rounded-full ${
               day === 10 ? "bg-wine font-semibold text-ivory shadow-md" : ""
             }`}
-            aria-label={day === 10 ? "July 10, wedding day" : undefined}
+            aria-label={day === 10 ? "January 10, wedding day" : undefined}
           >
             {day === 10 ? <span className="font-script text-2xl">10</span> : day}
           </div>
@@ -241,15 +241,15 @@ function Calendar() {
 function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => void }) {
   return (
     <div className={`fixed inset-0 z-40 flex items-center justify-center overflow-hidden bg-wine p-5 ${leaving ? "cover-leaving" : ""}`}>
-      <div className="absolute inset-0 opacity-60" style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "100% auto" }} />
+      <div className="absolute inset-0 opacity-60" style={{ backgroundImage: `url(${bg})`, backgroundSize: "100% auto" }} />
       <div className="cover-card relative flex h-[min(78svh,760px)] min-h-[520px] w-[min(86vw,420px)] flex-col justify-center overflow-visible rounded-[2rem] bg-wine text-center shadow-2xl">
         <div className="relative flex flex-1 flex-col items-center justify-center px-7 py-14 sm:px-10">
-          <img src={f1.url} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -left-14 -top-14 w-44 sm:-left-16 sm:-top-20 sm:w-60" />
-          <img src={f2.url} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-14 -right-14 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
+          <img src={f1} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -left-14 -top-14 w-44 sm:-left-16 sm:-top-20 sm:w-60" />
+          <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-14 -right-14 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
           <p className="relative text-[10px] uppercase tracking-[0.42em] text-ivory/75">The wedding of</p>
-          <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Pablo <span className="text-4xl">&amp;</span> Martina</h1>
+          <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Jaseel <span className="text-4xl">&amp;</span> Rinsha</h1>
           <div className="relative mx-auto my-8 h-px w-20 bg-gold/55" />
-          <p className="relative font-serif text-lg uppercase tracking-[0.28em] text-ivory">July 10, 2027</p>
+          <p className="relative font-serif text-lg uppercase tracking-[0.28em] text-ivory">January 10, 2027</p>
           <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
           <button
             onClick={onOpen}
@@ -351,9 +351,9 @@ function Index() {
   return (
     <main
       className="relative min-h-screen overflow-x-clip bg-wine font-serif text-ivory"
-      style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "100% auto", backgroundRepeat: "repeat-y" }}
+      style={{ backgroundImage: `url(${bg})`, backgroundSize: "100% auto", backgroundRepeat: "repeat-y" }}
     >
-      <audio ref={audioRef} src={music.url} loop preload="auto" aria-label="Romantic wedding instrumental" />
+      <audio ref={audioRef} src={music} loop preload="auto" aria-label="Romantic wedding instrumental" />
       {stage !== "open" && <InvitationCover leaving={stage === "leaving"} onOpen={openInvitation} />}
       {stage !== "open" && <Stars />}
       {celebrating && <StarPoppers />}
@@ -389,16 +389,16 @@ function Index() {
               <Frame
                 deco={
                   <>
-                    <img src={f1.url} alt="" className="floral-shadow pointer-events-none absolute -left-12 -top-16 z-10 w-44 sm:-left-16 sm:-top-20 sm:w-60" />
-                    <img src={f2.url} alt="" className="floral-shadow pointer-events-none absolute -bottom-16 -right-12 z-10 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
+                    <img src={f1} alt="" className="floral-shadow pointer-events-none absolute -left-12 -top-16 z-10 w-44 sm:-left-16 sm:-top-20 sm:w-60" />
+                    <img src={f2} alt="" className="floral-shadow pointer-events-none absolute -bottom-16 -right-12 z-10 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
                   </>
                 }
               >
                 <p className="text-xl italic text-ivory/85">You are invited to the wedding of</p>
                 <Line light />
-                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Pablo</h1>
+                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Jaseel</h1>
                 <p className="my-1 font-script text-5xl text-ivory/85">&amp;</p>
-                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Martina</h1>
+                <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Rinsha</h1>
                 <Line light />
                 <p className="mt-7 text-[11px] uppercase tracking-[0.4em] text-ivory/65">10 · 07 · 2027</p>
               </Frame>
@@ -408,8 +408,8 @@ function Index() {
               <Frame
                 deco={
                   <>
-                    <img src={f2.url} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -left-12 z-10 w-44 sm:-left-16 sm:w-56" />
-                    <img src={leaf.url} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -right-12 top-1/2 z-10 w-28 -translate-y-1/2 sm:-right-16 sm:w-36" />
+                    <img src={f2} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -left-12 z-10 w-44 sm:-left-16 sm:w-56" />
+                    <img src={leaf} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -right-12 top-1/2 z-10 w-28 -translate-y-1/2 sm:-right-16 sm:w-36" />
                   </>
                 }
               >
@@ -418,37 +418,37 @@ function Index() {
                 <Line light />
                 <div className="grid gap-8 sm:grid-cols-2">
                   <div>
-                    <p className="font-semibold text-ivory">Mr. &amp; Mrs. Pablo Iglesias<br />Martina Iglesias</p>
+                    <p className="font-semibold text-ivory">Mr. &amp; Mrs. Jaseel Iglesias<br />Rinsha Iglesias</p>
                     <p className="mt-2 text-base leading-relaxed text-ivory/70">Finca Son Berga, Es Capdellà, Calvià, Mallorca</p>
                   </div>
                   <div>
-                    <p className="font-semibold text-ivory">Mr. &amp; Mrs. Pablo Montero<br />Martina Montero</p>
+                    <p className="font-semibold text-ivory">Mr. &amp; Mrs. Jaseel Montero<br />Rinsha Montero</p>
                     <p className="mt-2 text-base leading-relaxed text-ivory/70">No. 42, Carrer de la Missió, Palma, Mallorca, Spain</p>
                   </div>
                 </div>
                 <p className="mt-12 text-sm leading-7 tracking-[0.18em] text-ivory/85">WE JOYFULLY ANNOUNCE<br />THE WEDDING OF OUR CHILDREN</p>
-                <p className="mt-8 font-script text-5xl text-ivory sm:text-6xl">Pablo Iglesias</p>
+                <p className="mt-8 font-script text-5xl text-ivory sm:text-6xl">Jaseel Iglesias</p>
                 <p className="my-1 font-script text-4xl text-ivory/80">&amp;</p>
-                <p className="font-script text-5xl text-ivory sm:text-6xl">Martina Montero</p>
+                <p className="font-script text-5xl text-ivory sm:text-6xl">Rinsha Montero</p>
                 <div className="mx-auto my-10 h-px w-20 bg-gold/60" />
                 <p className="text-sm tracking-[0.3em] text-ivory/80">WEDDING CEREMONY</p>
                 <p className="mt-3 text-2xl italic text-ivory">Santuari de Sant Salvador</p>
                 <p className="mt-5 text-sm uppercase tracking-[0.25em] text-ivory/75">At 18:30</p>
-                <p className="mt-5 text-lg tracking-[0.16em] text-ivory">SATURDAY <span className="mx-2 text-gold">|</span> <span className="text-4xl">10</span> <span className="mx-2 text-gold">|</span> JULY</p>
+                <p className="mt-5 text-lg tracking-[0.16em] text-ivory">SATURDAY <span className="mx-2 text-gold">|</span> <span className="text-4xl">10</span> <span className="mx-2 text-gold">|</span> January</p>
                 <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>
               </Frame>
             </Reveal>
 
             <Reveal className="my-24 sm:my-32">
-              <img src={f3.url} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(82%,540px)]" />
+              <img src={f3} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(82%,540px)]" />
             </Reveal>
 
             <Reveal>
               <Frame
                 deco={
                   <>
-                    <img src={leaf.url} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -left-12 top-1/3 z-10 w-28 -scale-x-100 sm:-left-16 sm:w-36" />
-                    <img src={f1.url} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -right-12 z-10 w-44 sm:-right-16 sm:w-60" />
+                    <img src={leaf} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -left-12 top-1/3 z-10 w-28 -scale-x-100 sm:-left-16 sm:w-36" />
+                    <img src={f1} alt="" loading="lazy" className="floral-shadow pointer-events-none absolute -bottom-16 -right-12 z-10 w-44 sm:-right-16 sm:w-60" />
                   </>
                 }
               >
@@ -458,7 +458,7 @@ function Index() {
                 <p className="italic text-ivory/80">The reception will take place at:</p>
                 <p className="mt-5 text-4xl text-ivory">18:30</p>
                 <div className="mt-5 flex items-center justify-center gap-4 tracking-[0.16em] text-ivory">
-                  <span>SATURDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>JULY</span>
+                  <span>SATURDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>January</span>
                 </div>
                 <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>
                 <div className="mx-auto mt-10 grid max-w-xs grid-cols-2 gap-4">
@@ -489,9 +489,9 @@ function Index() {
             </Reveal>
 
             <Reveal className="relative mt-24 text-center">
-              <img src={f4.url} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(90%,660px)]" />
+              <img src={f4} alt="" loading="lazy" className="floral-shadow mx-auto w-[min(90%,660px)]" />
               <div className="relative -mt-8 pb-24 sm:-mt-12">
-                <p className="font-script text-5xl text-ivory sm:text-6xl">Pablo &amp; Martina</p>
+                <p className="font-script text-5xl text-ivory sm:text-6xl">Jaseel &amp; Rinsha</p>
                 <p className="mt-4 text-[10px] uppercase tracking-[0.45em] text-ivory/60">Forever begins here</p>
                 <div className="mx-auto mt-7 h-px w-24 bg-gold/60" />
               </div>
