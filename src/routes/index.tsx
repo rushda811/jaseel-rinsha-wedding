@@ -242,8 +242,8 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
     <div className={`fixed inset-0 z-40 flex items-center justify-center overflow-hidden bg-wine p-5 ${leaving ? "cover-leaving" : ""}`}>
       <div className="absolute inset-0 opacity-60" style={{ backgroundImage: `url(${bg})`, backgroundSize: "100% auto" }} />
 <div className="cover-card relative mt-6 flex h-[min(78svh,760px)] min-h-[520px] w-[min(86vw,420px)] flex-col justify-center overflow-visible rounded-[2rem] bg-wine text-center shadow-2xl sm:mt-0">        <div className="relative flex flex-1 flex-col items-center justify-center px-7 py-14 sm:px-10">
-          <img src={f1} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -left-28 -top-20 w-64 sm:-left-32 sm:-top-24 sm:w-80" />
-          <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-20 -right-28 w-64 sm:-bottom-24 sm:-right-32 sm:w-80" />
+          <img src={f1} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -left-12 -top-20 w-64 sm:-left-24 sm:-top-24 sm:w-80" />
+          <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-20 -right-12 w-64 sm:-bottom-24 sm:-right-24 sm:w-80" />
           <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Jaseel <span className="text-4xl">&amp;</span> Rinsha</h1>
           <div className="relative mx-auto my-8 h-px w-20 bg-gold/55" />
         <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
@@ -251,7 +251,7 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
             onClick={onOpen}
             className="invite-button relative mt-12 inline-flex items-center gap-3 rounded-full border border-gold/65 bg-wine px-8 py-3.5 text-[11px] uppercase tracking-[0.25em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
           >
-            Open invitation          </button>
+            Open invitation </button>
         </div>
       </div>
     </div>
@@ -270,7 +270,6 @@ function Index() {
       document.body.style.overflow = "";
     };
   }, [stage]);
-
 
   const openInvitation = () => {
     setStage("leaving");
