@@ -486,40 +486,49 @@ Fathima Rinsha    </h3>
               </Frame>
             </Reveal>
 
-            <Reveal className="mt-36 sm:mt-44">
-              <section className="luxury-frame relative mx-auto w-[min(92%,720px)] rounded-[2rem] border border-gold/70 bg-wine-deep/45 text-center shadow-2xl">
-<h2 className="mt-4 text-2xl uppercase tracking-[0.18em] text-ivory">
-  Wedding Venue
-</h2>
+            
+<Reveal className="mt-24 sm:mt-32">
+  <section className="luxury-frame relative mx-auto w-[min(88%,620px)] rounded-2xl border border-gold/60 bg-wine-deep/45 px-5 py-10 text-center shadow-xl sm:px-10 sm:py-12">
 
-<p className="mt-6 font-serif text-4xl font-semibold tracking-[0.12em] text-ivory sm:text-5xl">
-  JAZEEEA
-</p>
+    <p className="text-[10px] uppercase tracking-[0.4em] text-gold/80">
+      Find us here
+    </p>
 
-<p className="mt-2 uppercase tracking-[0.25em] text-ivory/70">
-  CONVENTION CENTRE
-</p>
+    <h2 className="mt-3 font-serif text-2xl tracking-[0.12em] text-ivory sm:text-3xl">
+      Wedding Venue
+    </h2>
 
-<div className="mt-8 overflow-hidden rounded-[1.25rem] border border-gold/40">
-  <iframe
-    title="JAZEEEA Convention Centre map"
-    loading="lazy"
-    className="map-filter h-72 w-full"
-    src="https://maps.google.com/maps?q=JAZEEEA%20CONVENTION%20CENTRE&output=embed"
-  />
-</div>
+    <div className="mt-5">
+      <p className="font-serif text-3xl font-semibold tracking-[0.1em] text-gold sm:text-4xl">
+        JAZEEEA
+      </p>
+      <p className="mt-2 text-xs uppercase tracking-[0.25em] text-ivory/70">
+        Convention Centre
+      </p>
+    </div>
 
-<a
-  href={MAP_LINK}
-  target="_blank"
-  rel="noreferrer"
-  className="invite-button mt-7 inline-flex items-center gap-3 rounded-full border border-gold/70 px-8 py-3.5 text-xs uppercase tracking-[0.22em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine"
->
-  <MapPin size={16} />
-  Open location
-</a>
-              </section>
-            </Reveal>
+    <div className="mx-auto mt-7 w-full max-w-lg overflow-hidden rounded-xl border border-gold/40">
+      <iframe
+        title="JAZEEEA Convention Centre map"
+        loading="lazy"
+        className="map-filter block h-52 w-full sm:h-64"
+        src="https://maps.google.com/maps?q=JAZEEEA%20CONVENTION%20CENTRE&output=embed"
+      />
+    </div>
+
+    <a
+      href={MAP_LINK}
+      target="_blank"
+      rel="noreferrer"
+      className="invite-button mt-6 inline-flex items-center gap-2 rounded-full border border-gold/70 px-7 py-3 text-[10px] uppercase tracking-[0.22em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine"
+    >
+      <MapPin size={15} />
+      Get directions
+    </a>
+
+  </section>
+</Reveal>
+
 <Reveal className="mt-24 sm:mt-32">
   <Frame
     deco={
