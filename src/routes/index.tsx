@@ -469,10 +469,10 @@ Fathima Rinsha    </h3>
     <span className="text-xs font-semibold uppercase tracking-[0.3em] text-ivory/75">
       Sunday
     </span>
-
-    <span className="flex h-20 w-20 items-center justify-center rounded-full border-2 border-gold bg-gold/10 font-serif text-5xl font-bold text-gold shadow-[0_0_20px_rgba(212,175,55,0.18)]">
-      10
-    </span>
+    
+<span className="flex h-20 w-20 items-center justify-center border-y-2 border-gold font-serif text-5xl font-bold text-gold">
+  10
+</span>
 
     <span className="text-xs font-semibold uppercase tracking-[0.2em] text-ivory/75">
       January
