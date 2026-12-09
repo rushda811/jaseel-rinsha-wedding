@@ -516,7 +516,6 @@ Fathima Rinsha    </h3>
                 <div className="mx-auto mt-7 h-px w-24 bg-gold/60" />
               </div>
             </Reveal>
-          </div>
         </>
       )}
     </main>
