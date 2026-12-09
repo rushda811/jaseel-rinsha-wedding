@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Crown, MapPin, Music2, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
-import bg from "@/assets/background.webp.asset.json";
+import bg from "@/assets/background.webp";
 import f1 from "@/assets/flower1-decoration.webp";
 import f2 from "@/assets/flower2-decoration.webp";
 import f3 from "@/assets/flower3-decoration.webp";
