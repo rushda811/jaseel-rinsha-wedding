@@ -246,8 +246,25 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
           <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-14 -right-14 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
           <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Jaseel <span className="text-4xl">&amp;</span> Rinsha</h1>
           <div className="relative mx-auto my-8 h-px w-20 bg-gold/55" />
-          <p className="relative font-serif text-lg uppercase tracking-[0.28em] text-ivory">January 10, 2027</p>
-          <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
+<div className="relative mt-2 flex flex-col items-center text-center">
+  <p className="font-serif text-xs font-semibold uppercase tracking-[0.4em] text-gold">
+    Sunday
+  </p>
+
+  <p className="mt-1 font-serif text-7xl font-bold leading-none text-gold sm:text-8xl">
+    10
+  </p>
+
+  <p className="mt-2 font-serif text-lg font-semibold uppercase tracking-[0.3em] text-ivory">
+    January 2027
+  </p>
+
+  <div className="my-4 h-px w-16 bg-gold/60" />
+
+  <p className="text-xs uppercase tracking-[0.3em] text-ivory/80">
+    11:30 AM
+  </p>
+</div>          <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
           <button
             onClick={onOpen}
             className="invite-button relative mt-12 inline-flex items-center gap-3 rounded-full border border-gold/65 bg-wine px-8 py-3.5 text-[11px] uppercase tracking-[0.25em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
@@ -477,7 +494,7 @@ Fathima Rinsha    </h3>
   Wedding Venue
 </h2>
 
-<p className="mt-6 font-script text-5xl text-ivory sm:text-6xl">
+<p className="mt-6 font-serif text-4xl font-semibold tracking-[0.12em] text-ivory sm:text-5xl">
   JAZEEEA
 </p>
 
@@ -506,7 +523,22 @@ Fathima Rinsha    </h3>
                 </div>
               </section>
             </Reveal>
+<Section>
+  <Card className="py-20 sm:py-28">
+    <Flowers left={flower2b} right={flower8} faded />
 
+    <p className="font-arabic text-2xl leading-loose text-cocoa sm:text-3xl" dir="rtl">
+      وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+    </p>
+
+    <Divider />
+
+    <p className="italic text-lg text-cocoa">
+      "And among His signs is that He created for you spouses from among yourselves, that you may find comfort in them, and He placed between you affection and mercy."
+    </p>
+
+  </Card>
+</Section>
        
 <Reveal className="relative mt-24 text-center">
   <div className="relative z-10 -mb-2 pb-8">
