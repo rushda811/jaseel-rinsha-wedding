@@ -478,7 +478,7 @@ function Index() {
 Mohamed Jaseel
     </h3>
     <p className="mt-4 text-l uppercase tracking-[0.25em] text-gold">Son of</p>
-    <p className="mt-2 text-base text-ivory/90">Jashimudheen MT  &amp; Sajna Pt</p>
+    <p className="mt-2 text-base text-ivory/90">Jashimudheen  &amp; Sajna PT</p>
     <p className="mt-2 text-sm leading-relaxed text-ivory/70">
       Manayam Thodi (H), Vengara,
       <br />
