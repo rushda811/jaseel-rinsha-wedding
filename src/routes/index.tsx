@@ -427,9 +427,9 @@ function Index() {
 
       <Line light />
 
-      <p className="mt-5 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
-        10 · 01 · 2027
-      </p>
+  <p className="mt-5 text-xl uppercase tracking-[0.4em] text-ivory/65 sm:text-2xl">
+  10 · 01 · 2027
+</p>
     </div>
 
   </section>
