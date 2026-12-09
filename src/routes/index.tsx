@@ -245,7 +245,6 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
         <div className="relative flex flex-1 flex-col items-center justify-center px-7 py-14 sm:px-10">
           <img src={f1} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -left-14 -top-14 w-44 sm:-left-16 sm:-top-20 sm:w-60" />
           <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-14 -right-14 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
-          <p className="relative text-[10px] uppercase tracking-[0.42em] text-ivory/75">The wedding of</p>
           <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Jaseel <span className="text-4xl">&amp;</span> Rinsha</h1>
           <div className="relative mx-auto my-8 h-px w-20 bg-gold/55" />
           <p className="relative font-serif text-lg uppercase tracking-[0.28em] text-ivory">January 10, 2027</p>
@@ -254,12 +253,9 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
             onClick={onOpen}
             className="invite-button relative mt-12 inline-flex items-center gap-3 rounded-full border border-gold/65 bg-wine px-8 py-3.5 text-[11px] uppercase tracking-[0.25em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
           >
-            Open invitation
-            <span aria-hidden>✦</span>
-          </button>
+            Open invitation          </button>
         </div>
       </div>
-      <p className="absolute bottom-5 text-[9px] uppercase tracking-[0.35em] text-ivory/50 sm:bottom-7">Mallorca · Spain</p>
     </div>
   );
 }
