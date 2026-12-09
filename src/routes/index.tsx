@@ -246,9 +246,6 @@ function InvitationCover({ leaving, onOpen }: { leaving: boolean; onOpen: () => 
           <img src={f2} alt="" fetchPriority="high" className="floral-shadow pointer-events-none absolute -bottom-14 -right-14 w-44 sm:-bottom-20 sm:-right-16 sm:w-60" />
           <h1 className="relative mt-8 font-script text-6xl leading-tight text-ivory sm:text-7xl">Jaseel <span className="text-4xl">&amp;</span> Rinsha</h1>
           <div className="relative mx-auto my-8 h-px w-20 bg-gold/55" />
-<p className="mt-7 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
-  10 · 01 · 2027
-</p>
         <p className="relative mt-3 font-serif text-xl italic text-ivory/80">Cordially Invites</p>
           <button
             onClick={onOpen}
