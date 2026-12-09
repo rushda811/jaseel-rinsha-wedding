@@ -24,9 +24,9 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const WEDDING = new Date("2027-01-10T18:30:00+01:00").getTime();const VENUE = "Castell Son Claret, Mallorca, Spain";
-const MAP_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(VENUE)}`;
-
+const WEDDING = new Date("2027-01-10T11:30:00+05:30").getTime();
+const VENUE = "JAZEEEA Convention Centre";
+const MAP_LINK = "https://maps.app.goo.gl/n47DdMNrsf1gHvk67";
 function Stars() {
   const [stars, setStars] = useState<{ l: number; d: number; s: number; dl: number }[]>([]);
 
@@ -121,7 +121,7 @@ function Line({ light = false }: { light?: boolean }) {
       src={line}
       alt=""
       loading="lazy"
-      className={`mx-auto my-5 w-56 sm:w-72 ${light ? "line-pearl" : ""}`}
+      className={`mx-auto my-5 w-44 sm:w-60 ${light ? "line-pearl" : ""}`}
     />
   );
 }
@@ -232,7 +232,7 @@ const first = new Date(2027, 0, 1).getDay();
           </div>
         ))}
       </div>
-      <p className="mt-4 text-xs uppercase tracking-[0.24em] text-calendar-foreground/70">Saturday · The tenth</p>
+      <p className="mt-4 text-xs uppercase tracking-[0.24em] text-calendar-foreground/70">Sunday · The tenth</p>
     </div>
   );
 }
@@ -363,15 +363,6 @@ function Index() {
               {musicOn ? <Volume2 size={19} /> : <VolumeX size={19} />}
             </button>
           </div>
-
-          <div className="invitation-arrival pb-0 pt-20 text-lg sm:pt-24">
-            <Reveal>
-              <div className="mb-16 text-center">
-                <Music2 className="mx-auto mb-4 text-gold" size={20} strokeWidth={1} />
-                <p className="text-[10px] uppercase tracking-[0.5em] text-ivory/65">Together with their families</p>
-              </div>
-            </Reveal>
-
             <Reveal>
               <Frame
                 deco={
@@ -381,13 +372,14 @@ function Index() {
                   </>
                 }
               >
-                <p className="text-xl italic text-ivory/85">You are invited to the wedding of</p>
                 <Line light />
                 <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Jaseel</h1>
                 <p className="my-1 font-script text-5xl text-ivory/85">&amp;</p>
                 <h1 className="font-script text-7xl leading-tight text-ivory sm:text-8xl">Rinsha</h1>
                 <Line light />
-<p className="mt-7 text-[11px] uppercase tracking-[0.4em] text-ivory/65">10 · 01 · 2027</p>              </Frame>
+<p className="mt-7 text-base uppercase tracking-[0.4em] text-ivory/65 sm:text-lg">
+  10 · 01 · 2027
+</p>
             </Reveal>
 
            
@@ -419,9 +411,6 @@ function Index() {
       <p className="mt-5 text-sm italic leading-relaxed text-ivory/80 sm:text-base">
         “And among His signs is that He created for you spouses from among yourselves so that you may find comfort in them.”
       </p>
-      <p className="mt-3 text-xs tracking-widest text-gold">
-        SURAH AR-RUM · 30:21
-      </p>
     </div>
 
     <Line light />
@@ -434,30 +423,29 @@ function Index() {
 
     {/* Bride */}
     <h3 className="mt-10 font-script text-5xl text-ivory sm:text-6xl">
-      Fathima Rinsha
+Mohamed Jaseel
     </h3>
-    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold">Daughter of</p>
-    <p className="mt-2 text-base text-ivory/90">Rasheed &amp; Zeenath</p>
+    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold">Son of</p>
+    <p className="mt-2 text-base text-ivory/90">Jashimudheen MT  &amp; Sajeena Mol Pt</p>
     <p className="mt-2 text-sm leading-relaxed text-ivory/70">
-      Cholakkal House, Irumbuchola,
+      Manayam Thodi (H), Vengara,
       <br />
-      PO AR Nagar
+    PO Vengara, Malappuram
     </p>
 
     <p className="my-7 font-script text-5xl text-gold">&amp;</p>
 
     {/* Groom */}
     <h3 className="font-script text-5xl text-ivory sm:text-6xl">
-      Mohamed Jaseel
-    </h3>
-    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold">Son of</p>
+Fathima Rinsha    </h3>
+    <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gold"> Daughter of</p>
     <p className="mt-2 text-base text-ivory/90">
-      Jashimudheen MT &amp; Sajeena Mol Pt
+      Rasheed &amp; Zeenath
     </p>
     <p className="mt-2 text-sm leading-relaxed text-ivory/70">
-      Manayam Thodi (H), Vengara,
+      Cholakkal House, Irumbuchola,
       <br />
-      PO Vengara, Malappuram
+     PO, AR Nagar
     </p>
 
     <Line light />
@@ -499,18 +487,15 @@ function Index() {
                   </>
                 }
               >
-                <p className="mb-3 text-[10px] uppercase tracking-[0.4em] text-ivory/55">Dinner, dancing &amp; celebration</p>
+                <p className="mb-3 text-[10px] uppercase tracking-[0.4em] text-ivory/55">Dinner &amp; celebration</p>
                 <h2 className="text-2xl tracking-[0.3em] text-ivory">RECEPTION INFO</h2>
                 <Line light />
                 <p className="italic text-ivory/80">The reception will take place at:</p>
-                <p className="mt-5 text-4xl text-ivory">18:30</p>
-                <div className="mt-5 flex items-center justify-center gap-4 tracking-[0.16em] text-ivory">
-                  <span>SATURDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>January</span>
+<p className="mt-5 text-4xl text-ivory">11:30 AM</p>                <div className="mt-5 flex items-center justify-center gap-4 tracking-[0.16em] text-ivory">
+                  <span>SUNDAY</span><span className="border-x border-gold/60 px-5 text-5xl">10</span><span>January</span>
                 </div>
                 <p className="mt-2 tracking-[0.35em] text-ivory/75">2027</p>
                 <div className="mx-auto mt-10 grid max-w-xs grid-cols-2 gap-4">
-                  <div><p className="text-sm uppercase tracking-[0.2em] text-ivory/65">Welcome</p><p className="mt-1 text-3xl text-ivory">17:30</p></div>
-                  <div><p className="text-sm uppercase tracking-[0.2em] text-ivory/65">Reception</p><p className="mt-1 text-3xl text-ivory">20:00</p></div>
                 </div>
                 <h3 className="mt-12 font-script text-5xl text-ivory">Countdown</h3>
                 <Countdown />
@@ -521,16 +506,40 @@ function Index() {
             <Reveal className="mt-36 sm:mt-44">
               <section className="luxury-frame relative mx-auto w-[min(92%,720px)] rounded-[2rem] border border-gold/70 bg-wine-deep/45 text-center shadow-2xl">
                 <div className="p-6 sm:p-10">
-                  <p className="text-[10px] uppercase tracking-[0.4em] text-ivory/55">Continue the celebration</p>
-                  <h2 className="mt-4 text-2xl uppercase tracking-[0.18em] text-ivory">Wedding Reception Venue</h2>
-                  <p className="mt-6 font-script text-5xl text-ivory sm:text-6xl">Castell Son Claret</p>
-                  <p className="mt-2 uppercase tracking-[0.25em] text-ivory/70">Mallorca, Spain</p>
-                  <div className="mt-8 overflow-hidden rounded-[1.25rem] border border-gold/40">
-                    <iframe title="Castell Son Claret venue map" loading="lazy" className="map-filter h-72 w-full" src={`https://maps.google.com/maps?q=${encodeURIComponent(VENUE)}&output=embed`} />
-                  </div>
-                  <a href={MAP_LINK} target="_blank" rel="noreferrer" className="invite-button mt-7 inline-flex items-center gap-3 rounded-full border border-gold/70 px-8 py-3.5 text-xs uppercase tracking-[0.22em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine">
-                    <MapPin size={16} /> Open location
-                  </a>
+          <p className="text-[10px] uppercase tracking-[0.4em] text-ivory/55">
+  Join us to celebrate
+</p>
+
+<h2 className="mt-4 text-2xl uppercase tracking-[0.18em] text-ivory">
+  Wedding Venue
+</h2>
+
+<p className="mt-6 font-script text-5xl text-ivory sm:text-6xl">
+  JAZEEEA
+</p>
+
+<p className="mt-2 uppercase tracking-[0.25em] text-ivory/70">
+  CONVENTION CENTRE
+</p>
+
+<div className="mt-8 overflow-hidden rounded-[1.25rem] border border-gold/40">
+  <iframe
+    title="JAZEEEA Convention Centre map"
+    loading="lazy"
+    className="map-filter h-72 w-full"
+    src="https://maps.google.com/maps?q=JAZEEEA%20CONVENTION%20CENTRE&output=embed"
+  />
+</div>
+
+<a
+  href={MAP_LINK}
+  target="_blank"
+  rel="noreferrer"
+  className="invite-button mt-7 inline-flex items-center gap-3 rounded-full border border-gold/70 px-8 py-3.5 text-xs uppercase tracking-[0.22em] text-ivory transition duration-500 hover:bg-ivory hover:text-wine"
+>
+  <MapPin size={16} />
+  Open location
+</a>
                 </div>
               </section>
             </Reveal>
