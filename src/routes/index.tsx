@@ -18,7 +18,7 @@ head: () => ({
     { title: "Jaseel & Rinsha — January 10, 2027" },
     {
       name: "description",
-      content: "You are cordially invited to celebrate the wedding of Mohamed Jaseel & Fathima Rinsha on January 10, 2027, at JAZEEEA Convention Centre.",
+      content: "You are cordially invited to celebrate the wedding of Mohamed Jaseel & Fathima Rinsha on January 10, 2027, at JAZEERA Convention Centre.",
     },
     { property: "og:title", content: "Jaseel & Rinsha — January 10, 2027" },
     {
@@ -44,7 +44,7 @@ component: Index,
 });
 
 const WEDDING = new Date("2027-01-10T11:30:00+05:30").getTime();
-const VENUE = "JAZEEEA Convention Centre";
+const VENUE = "JAZEERA Convention Centre";
 const MAP_LINK = "https://maps.app.goo.gl/n47DdMNrsf1gHvk67";
 function Stars() {
   const [stars, setStars] = useState<{ l: number; d: number; s: number; dl: number }[]>([]);
@@ -580,7 +580,7 @@ Fathima Rinsha    </h3>
 
     <div className="mt-5">
       <p className="font-serif text-3xl font-semibold tracking-[0.1em] text-gold sm:text-4xl">
-        JAZEEEA
+        JAZEERA
       </p>
       <p className="mt-2 text-m uppercase tracking-[0.25em] text-ivory/70">
         Convention Centre
@@ -590,7 +590,7 @@ Fathima Rinsha    </h3>
 <div className="mx-auto mt-7 w-full max-w-lg overflow-hidden rounded-xl border border-gold/40">
   <img
     src={venue}
-    alt="JAZEEEA Convention Centre"
+    alt="JAZEERA Convention Centre"
     className="h-52 w-full object-cover sm:h-64"
     loading="lazy"
   />
